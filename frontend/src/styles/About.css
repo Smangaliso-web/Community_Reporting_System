@@ -1,0 +1,42 @@
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.about-container h2,
+.about-container h3 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.about-intro,
+.about-benefits,
+.about-process {
+  margin-bottom: 2rem;
+  padding: 1rem 1.5rem;
+  background-color: #f9f9f9;
+  border-left: 4px solid #3498db;
+  border-radius: 6px;
+}
+
+.about-benefits ul,
+.about-process ol {
+  margin-left: 1.2rem;
+  padding-left: 1rem;
+}
+
+.about-benefits li,
+.about-process li {
+  margin-bottom: 0.75rem;
+  line-height: 1.6;
+}
+
+.about-benefits strong,
+.about-process strong {
+  color: #1a73e8;
+}
